@@ -8,6 +8,7 @@ AI stopped being a science project and became the plumbing of every product you 
 |---|---|---|
 | Python | The language of AI: the programming foundation for everything below | [srinipusuluri.github.io/python2027](https://srinipusuluri.github.io/python2027/) |
 | AI/ML | The foundation: how machines learn from data | [srinipusuluri.github.io/aiml2027](https://srinipusuluri.github.io/aiml2027/) |
+| ML Algorithms | Core machine learning algorithms explained | [srinipusuluri.github.io/8-MLAlgorithms2027](https://srinipusuluri.github.io/8-MLAlgorithms2027/) |
 | LLM | How large language models are built, run and steered | [srinipusuluri.github.io/llm2027](https://srinipusuluri.github.io/llm2027/) |
 | RAG | Grounding answers in real, current knowledge | [srinipusuluri.github.io/rag2027](https://srinipusuluri.github.io/rag2027/) |
 | LangChain | Chains, agents and graphs that do real work | [srinipusuluri.github.io/langchain2027](https://srinipusuluri.github.io/langchain2027/) |
