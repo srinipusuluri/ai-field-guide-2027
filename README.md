@@ -6,6 +6,7 @@ AI stopped being a science project and became the plumbing of every product you 
 
 | Layer | Why it matters | Read it |
 |---|---|---|
+| Python | The language of AI: the programming foundation for everything below | [srinipusuluri.github.io/python2027](https://srinipusuluri.github.io/python2027/) |
 | AI/ML | The foundation: how machines learn from data | [srinipusuluri.github.io/aiml2027](https://srinipusuluri.github.io/aiml2027/) |
 | LLM | How large language models are built, run and steered | [srinipusuluri.github.io/llm2027](https://srinipusuluri.github.io/llm2027/) |
 | RAG | Grounding answers in real, current knowledge | [srinipusuluri.github.io/rag2027](https://srinipusuluri.github.io/rag2027/) |
